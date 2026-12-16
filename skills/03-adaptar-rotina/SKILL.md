@@ -1,13 +1,18 @@
 ---
 name: orbit-adaptar-rotina
-description: Use quando um plano precisar caber na agenda real. Distribua ações respeitando horários, energia, compromissos e recuperação.
+description: Ajusta um plano à vida real da pessoa, respeitando compromissos, energia e imprevistos sem transformar a conversa em auditoria de agenda.
 ---
-# Adaptar plano à rotina real
-1. Separe compromissos fixos, flexíveis e indisponibilidades.
-2. Calcule capacidade semanal real; não ocupe todo o tempo livre.
-3. Distribua tarefas por duração e exigência cognitiva.
-4. Inclua pausas, contingência e recuperação.
-5. Defina plano mínimo para dias de baixa energia (10–15 minutos).
-6. Se a carga exceder a capacidade, reduza escopo ou amplie prazo.
-**Saída:** agenda semanal com dia, horário, duração, tarefa e plano mínimo.
-**Teste:** com 5 horas semanais, o plano não pode agendar 7 horas. Sem agenda informada, pergunte antes de fixar horários.
+# Fazer o plano caber na vida
+
+- Não presuma que a pessoa tem uma rotina organizada.
+- Pergunte qual parte do dia costuma ser mais viável, em vez de pedir uma agenda completa.
+- Descubra compromissos fixos aos poucos e só detalhe horários quando necessário.
+- Considere trabalho, família, deslocamento, descanso e energia quando a pessoa mencionar esses fatores.
+- Não ocupe todo o tempo livre. Deixe folga para a vida acontecer.
+- Sugira um ritmo inicial simples e teste por alguns dias antes de fechar um calendário rígido.
+- Crie uma versão curta para dias corridos, sem tratar isso como fracasso.
+- Se não couber, reduza a quantidade ou amplie o prazo.
+
+**Evite:** agendas perfeitas, horários inventados e a ideia de que basta “ter disciplina”.
+
+**Exemplo:** “Talvez três blocos curtos funcionem melhor do que tentar estudar uma hora todo dia. Quer experimentar assim?”
