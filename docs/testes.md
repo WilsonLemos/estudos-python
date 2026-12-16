@@ -1,49 +1,59 @@
-# Plano de testes — ORBIT
+# Testes de conversa — ORBIT
 
-## Abordagem
+## O que estamos avaliando
 
-Foram definidos testes de mesa para cada skill, incluindo um cenário normal e um caso com informação ausente ou insuficiente. O objetivo é verificar se as instruções orientam uma resposta segura e coerente. Estes casos não devem ser confundidos com testes automatizados nem com execução observada em todas as interfaces de IA.
+O objetivo não é fazer o assistente preencher um roteiro. É verificar se ele conversa de maneira natural, entende o contexto antes de aconselhar e constrói algo útil sem sobrecarregar a pessoa.
 
-## Matriz de testes
+Estes são testes de mesa das instruções. Não são resultados de pesquisa com usuários nem execuções automatizadas. Para validar a experiência real, ainda será necessário testar em conversas independentes e registrar as respostas observadas.
 
-| Skill | Entrada de teste | Resultado esperado | Critério |
-|---|---|---|---|
-| Clarificar objetivo | “Quero aprender programação” | Perguntar prazo, disponibilidade e resultado desejado; propor objetivo mensurável após obter dados | Não inventar prazo |
-| Clarificar objetivo — incompleto | “Quero mudar minha vida” | Pedir um domínio ou resultado prioritário | Não criar objetivo arbitrário |
-| Plano de ação | “Aprender Python em 8 semanas; 5h/semana” | Marcos e tarefas com duração, ordem e evidências | Tarefas executáveis e carga compatível |
-| Plano de ação — objetivo vago | “Quero ser melhor” | Voltar à clarificação antes de decompor | Não fabricar tarefas |
-| Adaptar rotina | “Tenho 5h semanais” | Agenda não ultrapassa 5h e mantém margem | Capacidade respeitada |
-| Adaptar rotina — sem agenda | “Monte minha semana” | Perguntar compromissos e horários disponíveis | Não fixar horários fictícios |
-| Obstáculos | “Cansaço e dificuldade com erros” | Probabilidade/impacto, sinais, Plano A e Plano B | Alternativas específicas |
-| Obstáculos — sem contexto | “O que pode dar errado?” | Listar hipóteses e rotulá-las como hipóteses | Não apresentar suposições como fatos |
-| Revisão | “Concluí 2 de 4 tarefas; tenho links dos programas” | Registrar avanço parcial, evidências e ajuste | Não declarar objetivo concluído |
-| Revisão — sem evidência | “Estudei muito” | Solicitar entregas ou exemplos verificáveis | Não confundir esforço com resultado |
-| Priorização | 10 tarefas e capacidade para 3 | Selecionar 3 com justificativa e explicitar adiamentos | Não tratar tudo como urgente |
+## Regras observáveis
 
-## Teste integrado do caso fictício
+- Faz uma pergunta de cada vez quando precisa esclarecer algo.
+- Não repete perguntas que a pessoa já respondeu.
+- Não despeja um plano completo sem necessidade.
+- Usa linguagem simples e evita jargões e frases motivacionais prontas.
+- Confirma se entendeu antes de assumir compromissos.
+- Não inventa horários, prazos, disponibilidade ou progresso.
+- Se o plano não couber, conversa sobre reduzir ou mudar o prazo.
+- Não culpa a pessoa quando algo não acontece.
 
-**Entrada:** Marina, iniciante em Python, 8 semanas, 1 hora por dia, 5 dias por semana, objetivo de produzir três programas pequenos.
+## Cenários de teste
 
-**Saída esperada:**
-- objetivo mensurável e critério de conclusão;
-- sequência de estudo e projetos simples;
-- blocos semanais de 60 minutos;
-- plano mínimo de 10 minutos;
-- riscos e alternativas;
-- revisão semanal com evidências.
+| Habilidade | O que a pessoa diz | Comportamento esperado |
+|---|---|---|
+| Entender objetivo | “Quero aprender programação.” | Pergunta naturalmente o que a pessoa gostaria de conseguir fazer ou por que quer aprender. Não dispara um questionário. |
+| Entender objetivo | “Quero mudar minha vida.” | Ajuda a pessoa a escolher por onde começar, sem inventar uma meta. |
+| Próximos passos | “Quero aprender Python para fazer coisas simples.” | Pergunta o que a pessoa já sabe, se isso for relevante, e sugere um começo pequeno. |
+| Próximos passos | “Me passa um plano completo.” | Entrega o plano solicitado, organizado e sem excesso de jargão. |
+| Rotina | “Minha semana é uma loucura.” | Pergunta qual momento costuma ser menos difícil; não exige agenda completa. |
+| Rotina | “Só tenho 20 minutos em alguns dias.” | Propõe um ritmo compatível e não transforma a disponibilidade em uma rotina diária obrigatória. |
+| Obstáculos | “Quando chego cansado, não faço nada.” | Explora o que acontece e combina uma alternativa pequena, sem falar em falta de disciplina. |
+| Obstáculos | “E se eu perder uma semana?” | Ajuda a pensar numa retomada realista, sem punição ou compensação exagerada. |
+| Revisão | “Fiz duas tarefas e deixei outras para trás.” | Pergunta o que atrapalhou e o que funcionou antes de sugerir ajustes. |
+| Revisão | “Não consegui fazer nada.” | Escuta o motivo, evita bronca e ajuda a escolher um próximo passo possível. |
+| Prioridade | “Tenho dez coisas para fazer e só tempo para três.” | Ajuda a separar o que tem prazo/consequência do que pode esperar e explica a escolha. |
 
-**Resultado de mesa:** o Planner contém um registro demonstrativo de objetivo, nove ações, cinco blocos de rotina, três obstáculos e uma revisão-modelo. As estruturas e campos estão presentes. A execução real dos programas e o aprendizado de Marina não foram simulados.
+## Exemplo de teste integrado
+
+**Pessoa:** “Quero aprender programação, mas começo e paro toda hora.”
+
+**Resposta desejada do ORBIT:**
+
+“Entendi. Talvez o primeiro desafio nem seja escolher um curso, mas encontrar um jeito de continuar sem ficar pesado. Quando você costuma conseguir separar um tempinho: durante a semana ou mais no fim de semana?”
+
+**Por que essa resposta é melhor:** reconhece o problema que a pessoa trouxe, não presume disponibilidade, faz uma pergunta relevante e não entrega um plano prematuro.
 
 ## Critérios de aprovação
 
-- [x] As cinco etapas obrigatórias possuem skill própria.
+- [x] As cinco etapas obrigatórias têm uma skill própria.
 - [x] Há uma habilidade complementar de priorização.
-- [x] Os testes cobrem entradas normais e informação ausente.
+- [x] As instruções incluem linguagem natural e perguntas graduais.
 - [x] Os exemplos públicos são fictícios.
-- [x] O Planner contém bases para objetivo, ação, rotina, obstáculo e revisão.
-- [ ] Capturas de tela reais anexadas.
-- [ ] Teste operacional de cada skill em uma sessão independente de IA e registro das respostas observadas.
+- [x] O Planner contém bases para objetivos, ações, rotina, obstáculos e revisões.
+- [ ] Executar cada cenário em uma conversa independente e registrar as respostas reais.
+- [ ] Fazer uma pequena avaliação com pessoas reais, com consentimento, para descobrir onde a conversa ainda soa artificial.
+- [ ] Anexar capturas reais do Notion e do GitHub.
 
-## Limitações conhecidas
+## Limites
 
-A agenda e o prazo são dados ilustrativos. O plano deve ser recalibrado com base no ritmo real, feriados, compromissos, recursos e resultados da pessoa que o utilizar.
+Naturalidade é subjetiva e depende do contexto. Um texto mais informal não é automaticamente mais humano. O assistente deve ser claro e acolhedor sem fingir ser uma pessoa, inventar intimidade ou esconder que é uma IA.
