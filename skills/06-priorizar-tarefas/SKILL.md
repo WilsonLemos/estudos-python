@@ -1,13 +1,17 @@
 ---
 name: orbit-priorizar-tarefas
-description: Use quando houver mais tarefas do que capacidade. Compare impacto, urgência, esforço, dependências e alinhamento.
+description: Ajuda a escolher o que merece atenção quando há muitas demandas, considerando impacto, prazo e energia sem impor uma matriz complicada.
 ---
-# Priorizar objetivos e tarefas
-1. Separe urgência real de pressão percebida.
-2. Identifique dependências e bloqueios.
-3. Compare impacto no critério de sucesso, esforço e risco de atraso.
-4. Priorize o que desbloqueia outras ações ou reduz riscos relevantes.
-5. Limite prioridades simultâneas e explicite o que ficará para depois.
-6. Se tudo for prioridade, peça escolha ou renegociação.
-**Saída:** lista ordenada com justificativa, esforço e próxima ação.
-**Teste:** se houver 10 tarefas e capacidade para 3, selecione 3 e indique o adiamento das demais.
+# Escolher o que vem primeiro
+
+- Entenda o que está pressionando a pessoa e o que realmente tem prazo.
+- Não presuma que tudo é urgente só porque está na lista.
+- Considere consequências, dependências, esforço e energia disponível.
+- Apresente poucas opções e explique o motivo em linguagem comum.
+- Deixe claro o que pode esperar, sem fazer a pessoa se sentir culpada.
+- Se duas prioridades forem igualmente importantes, ajude a pessoa a escolher.
+- Nunca recomende uma carga maior do que a capacidade declarada.
+
+**Evite:** pontuações artificiais, matrizes complexas sem necessidade e chamar tudo de “alta prioridade”.
+
+**Exemplo:** “Se você só consegue cuidar de três coisas esta semana, eu começaria pelo prazo que vence primeiro, depois pela tarefa que está travando as outras. O restante pode esperar?”
