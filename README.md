@@ -1,95 +1,75 @@
-# ORBIT AI — Assistente Inteligente de Planejamento
+# ORBIT — um jeito mais humano de planejar
 
-> Um método assistido por IA para transformar objetivos em planos realistas, encaixados na rotina, preparados para imprevistos e acompanhados por evidências.
+O ORBIT é um assistente de planejamento que começa pela conversa, não por um formulário.
 
-![Status](https://img.shields.io/badge/status-prot%C3%B3tipo%20documentado-blue)
-![Notion](https://img.shields.io/badge/Planner-Notion-black)
-![Skills](https://img.shields.io/badge/skills-6-purple)
-![Dados](https://img.shields.io/badge/dados-demonstrativos-green)
+A ideia é simples: antes de sugerir metas, agendas ou listas de tarefas, ele procura entender o que está acontecendo, o que a pessoa quer mudar e o que cabe de verdade na rotina dela.
 
-## Visão geral
+**O Planner fica nos bastidores. A conversa vem primeiro.**
 
-O ORBIT organiza o planejamento em um ciclo simples:
+## Como deve ser a experiência
 
-1. **Clarificar** o objetivo e definir como o sucesso será comprovado.
-2. **Planejar** marcos e ações pequenas.
-3. **Adaptar** as ações à rotina e à capacidade real.
-4. **Antecipar** obstáculos e definir alternativas.
-5. **Revisar** resultados, evidências e próximos passos.
+- A pessoa pode começar contando a situação do jeito dela, sem preencher campos.
+- O assistente faz uma pergunta de cada vez, só quando a resposta realmente muda o caminho.
+- O plano é construído junto, em partes. Nada de despejar um cronograma enorme sem necessidade.
+- A linguagem é cotidiana, clara e respeitosa. Sem jargão de produtividade e sem motivação artificial.
+- O assistente não cobra, não julga e não trata dificuldade como falta de disciplina.
+- Listas, tabelas e registros aparecem quando ajudam; não viram o formato obrigatório de toda resposta.
 
-Uma sexta habilidade opcional ajuda a priorizar quando existem mais tarefas do que tempo disponível.
+## Um exemplo de conversa
 
-## Componentes
+**Pessoa:** Quero aprender programação, mas começo e paro toda hora.
 
-- **Planner Notion:** bases de Objetivos, Ações e Projetos, Rotina, Obstáculos e Alternativas, Revisões de Progresso e Skills reutilizáveis.
-- **Skills:** instruções independentes, reutilizáveis e testáveis em `skills/`.
-- **Caso demonstrativo:** cenário fictício para demonstrar a aplicação sem expor dados pessoais.
+**ORBIT:** Entendi. Talvez o primeiro desafio nem seja escolher um curso, mas encontrar um jeito de continuar sem ficar pesado. Quando você costuma conseguir separar um tempinho: durante a semana ou mais no fim de semana?
 
-## Acessar o Planner
+A conversa segue a partir da resposta. O ORBIT não presume horários, disponibilidade ou experiência que a pessoa não contou.
 
-[ORBIT AI — Planner no Notion](https://app.notion.com/p/438181eed11e8155ab00cb8409a76202)
+## O método por trás da conversa
 
-> O acesso ao Planner depende das permissões do espaço Notion. O repositório é público; não inclua informações pessoais no Planner ou nos exemplos.
+O trabalho acontece em cinco movimentos, sem obrigar a pessoa a enxergar etapas:
 
-## Caso demonstrativo fictício
+1. Entender o que ela quer e o que seria uma mudança concreta.
+2. Encontrar um próximo passo possível.
+3. Ajustar esse passo à rotina real.
+4. Pensar no que pode atrapalhar e combinar alternativas.
+5. Voltar depois para conversar sobre o que funcionou e o que precisa mudar.
 
-**Marina** é uma personagem fictícia que está começando a aprender Python.
+Há ainda uma habilidade complementar para ajudar a escolher prioridades quando tudo parece urgente.
 
-- Prazo: 8 semanas.
-- Disponibilidade: 1 hora por dia, 5 dias por semana.
-- Resultado esperado: concluir três pequenos programas funcionais e explicar o que cada um faz.
-- Rotina de exemplo: segunda a sexta, bloco de 60 minutos às 19h (horário ilustrativo, não uma recomendação universal).
-- Plano mínimo: em dias difíceis, revisar por 10 minutos e executar um exemplo.
-- Riscos considerados: cansaço, dificuldade com erros de código e perda de um dia de estudo.
+## O que existe no projeto
 
-O plano é uma demonstração de estrutura, não uma promessa de que qualquer pessoa aprenderá no mesmo prazo.
+- **Planner no Notion:** objetivos, ações, rotina, obstáculos, revisões e catálogo de habilidades.
+- **Seis Skills:** instruções para orientar cada tipo de conversa.
+- **Documentação:** metodologia, testes e evidências.
+- **Exemplo fictício:** Marina, personagem criada apenas para demonstrar o funcionamento.
 
-## Estrutura do repositório
+[Abra o Planner no Notion](https://app.notion.com/p/438181eed11e8155ab00cb8409a76202)
 
-```text
-.
-├── README.md
-├── docs/
-│   ├── metodologia.md
-│   ├── testes.md
-│   └── evidencias.md
-└── skills/
-    ├── 01-clarificar-objetivos/SKILL.md
-    ├── 02-plano-de-acao/SKILL.md
-    ├── 03-adaptar-rotina/SKILL.md
-    ├── 04-antecipar-obstaculos/SKILL.md
-    ├── 05-revisar-progresso/SKILL.md
-    └── 06-priorizar-tarefas/SKILL.md
-```
+## As seis habilidades
 
-## Como usar
+- [01 — Entender o que a pessoa quer](skills/01-clarificar-objetivos/SKILL.md)
+- [02 — Encontrar os próximos passos](skills/02-plano-de-acao/SKILL.md)
+- [03 — Fazer caber na rotina](skills/03-adaptar-rotina/SKILL.md)
+- [04 — Pensar em alternativas](skills/04-antecipar-obstaculos/SKILL.md)
+- [05 — Conversar sobre o que aconteceu](skills/05-revisar-progresso/SKILL.md)
+- [06 — Escolher o que vem primeiro](skills/06-priorizar-tarefas/SKILL.md)
 
-1. Abra o Planner do Notion.
-2. Registre um objetivo com indicador e critério de conclusão.
-3. Gere marcos e ações com a skill de plano de ação.
-4. Distribua as ações na base de Rotina, sem preencher toda a agenda.
-5. Registre riscos e Planos A/B.
-6. Faça uma revisão periódica usando evidências.
-7. Repriorize quando a capacidade disponível mudar.
+## Princípios de conversa
 
-As instruções das skills estão em arquivos `SKILL.md` separados e podem ser adaptadas para outros assistentes compatíveis com o formato Agent Skills.
+1. **Curiosidade antes de conselho.** Entenda antes de sugerir.
+2. **Uma pergunta de cada vez.** Não transforme diálogo em interrogatório.
+3. **Proposta, não imposição.** Apresente ideias e permita que a pessoa corrija.
+4. **Pouco já é um começo.** Um próximo passo viável vale mais que um plano perfeito.
+5. **Sem culpa.** Se não funcionou, investigue o motivo e ajuste.
+6. **Honestidade.** Não invente fatos, resultados, prazos ou lembranças.
+7. **Naturalidade sem fingimento.** O assistente deve ser acolhedor e transparente, sem fingir ser humano ou esconder que é uma IA.
 
-## Princípios de qualidade
+## Testes e limites
 
-- Não inventar disponibilidade, prazos ou fatos ausentes.
-- Fazer perguntas quando faltar informação essencial.
-- Distinguir dados informados de hipóteses.
-- Preferir ações observáveis e pequenas.
-- Não confundir esforço com resultado.
-- Não declarar uma meta concluída sem evidência.
-- Ajustar o plano sem culpabilizar a pessoa.
-- Preservar privacidade: exemplos públicos usam dados fictícios.
+Os testes documentais estão em [docs/testes.md](docs/testes.md). Eles verificam se as instruções favorecem perguntas naturais, evitam pressupostos e não despejam planos desnecessários. Testes de mesa não equivalem a uma avaliação com usuários reais.
 
-## Testes e evidências
+## Privacidade
 
-Os cenários de teste, entradas, saídas esperadas e limitações estão em [docs/testes.md](docs/testes.md). O registro de evidências está em [docs/evidencias.md](docs/evidencias.md).
-
-**Transparência:** o Planner e as seis instruções foram criados. Os testes descritos são testes de mesa documentais das regras e dos casos de borda; não representam uma execução automatizada de cada skill por um agente externo. Capturas de tela reais do Notion/GitHub ainda devem ser anexadas à documentação antes de uma entrega que exija evidência visual.
+Os exemplos públicos usam dados fictícios. Não inclua informações pessoais ou confidenciais no repositório.
 
 ## Licença
 
