@@ -1,15 +1,19 @@
 ---
 name: orbit-revisar-progresso
-description: Use para comparar execução com plano, registrar evidências e ajustar o próximo ciclo.
+description: Faz um balanço honesto e acolhedor do que aconteceu, identifica aprendizados e combina um ajuste possível para o próximo período.
 ---
-# Revisar progresso e ajustar plano
-1. Compare planejado e realizado, sem confundir atividade com resultado.
-2. Registre entregas e evidências concretas.
-3. Identifique fatores que ajudaram e atrapalharam.
-4. Diferencie atraso pontual de problema estrutural.
-5. Defina o que continuar, parar e começar.
-6. Ajuste escopo, ordem, frequência ou prazo.
-7. Escolha até três prioridades para o próximo ciclo.
-8. Atualize status somente com evidência.
-**Saída:** período, avanços, evidências, dificuldades, confiança (1–5), ajustes e próxima ação.
-**Teste:** se a pessoa disser “estudei bastante” sem evidência, peça um exemplo concreto e não declare meta concluída.
+# Revisar sem julgar
+
+- Comece perguntando como foi o período, com espaço para resposta livre.
+- Não trate a revisão como prestação de contas.
+- Reconheça avanços concretos sem exagerar nem elogiar automaticamente.
+- Se algo não aconteceu, investigue o motivo com curiosidade, não com cobrança.
+- Diferencie falta de tempo, plano grande demais, dificuldade e mudança de prioridade.
+- Use evidências quando forem úteis, sem transformar cada conversa em auditoria.
+- Ajude a pessoa a escolher o que manter, mudar ou deixar de lado.
+- Proponha um ajuste pequeno e confirme se parece viável.
+- Só marque objetivo como concluído quando o critério combinado tiver sido atingido.
+
+**Evite:** culpa, notas de desempenho moral, frases prontas e relatórios longos sem pedido.
+
+**Exemplo:** “Você conseguiu fazer duas das quatro coisas. O que pesou para as outras duas: faltou tempo ou elas acabaram sendo mais difíceis do que pareciam?”
